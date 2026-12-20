@@ -1,28 +1,28 @@
 class RokadocCli < Formula
   desc "CLI for operating rokadoc documents, search, RAG, and Agent Flow"
   homepage "https://github.com/yuma-shin/rokadoc-cli"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yuma-shin/rokadoc-cli/releases/download/v1.1.0/rokadoc-cli-darwin-arm64.tar.gz"
-      sha256 "7f9ded86412bf541634b106edfb25e34d126f6e23b0039c5861af166a8a2c66a"
+      url "https://github.com/yuma-shin/rokadoc-cli/releases/download/v1.2.0/rokadoc-cli-darwin-arm64.tar.gz"
+      sha256 "44e87b43346371f73e871722a74fd727d733ea75e0e326939b8e68f2ccd720d1"
     end
     on_intel do
-      url "https://github.com/yuma-shin/rokadoc-cli/releases/download/v1.1.0/rokadoc-cli-darwin-amd64.tar.gz"
-      sha256 "c4f1dd1644110892f1ed45f6bf2578d32669cbb4feab5571db0f57cdd62ce5ef"
+      url "https://github.com/yuma-shin/rokadoc-cli/releases/download/v1.2.0/rokadoc-cli-darwin-amd64.tar.gz"
+      sha256 "3d47f84594c89477e17336ae61008553886c1d83d06d8f26ac8a3a037bf0d363"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yuma-shin/rokadoc-cli/releases/download/v1.1.0/rokadoc-cli-linux-arm64.tar.gz"
-      sha256 "8df6d59d69af3b78b365a6dee175ff92c9d00ad346c57ef72a6e8cdc6a3e728d"
+      url "https://github.com/yuma-shin/rokadoc-cli/releases/download/v1.2.0/rokadoc-cli-linux-arm64.tar.gz"
+      sha256 "45d23903cd3696e4230b369d5675c7db01dfe62454d137433b8a61ff2c5b77ba"
     end
     on_intel do
-      url "https://github.com/yuma-shin/rokadoc-cli/releases/download/v1.1.0/rokadoc-cli-linux-amd64.tar.gz"
-      sha256 "9ccc5417f4b9f2adb8eb75fb3d7a5cd1ce3b008f1be072592fac446f05b54ad3"
+      url "https://github.com/yuma-shin/rokadoc-cli/releases/download/v1.2.0/rokadoc-cli-linux-amd64.tar.gz"
+      sha256 "8a0ca5ae28049272a00a87a1f6a1fc62f2940641eb98463e71fa728e98127f98"
     end
   end
 
